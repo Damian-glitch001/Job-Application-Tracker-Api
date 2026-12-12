@@ -4,9 +4,9 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "test": "nodemon --test server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "nodemon server.js",
-    "dev":    "server.js"
+    "dev":    "nodemon server.js"
   },
   "keywords": [],
   "author": "",
