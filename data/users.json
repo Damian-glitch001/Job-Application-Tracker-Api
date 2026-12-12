@@ -1,0 +1,66 @@
+[
+  {
+    "Id": "USR002",
+    "email": "user002@example.invalid",
+    "password": "$2b$10$jcOUtnj2EovduG82kLQUZ.SmFPfJRLWBGmbZ9bEi/AMtdHn3bRihu",
+    "role": "admin",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "Id": "USR003",
+    "email": "user003@example.invalid",
+    "password": "$2b$10$jcOUtnj2EovduG82kLQUZ.SmFPfJRLWBGmbZ9bEi/AMtdHn3bRihu",
+    "role": "recruiter",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "Id": "USR005",
+    "email": "user005@example.invalid",
+    "password": "$2b$10$jcOUtnj2EovduG82kLQUZ.SmFPfJRLWBGmbZ9bEi/AMtdHn3bRihu",
+    "role": "applicant",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "Id": "USR006",
+    "email": "user006@example.invalid",
+    "password": "$2b$10$jcOUtnj2EovduG82kLQUZ.SmFPfJRLWBGmbZ9bEi/AMtdHn3bRihu",
+    "role": "applicant",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "Id": "USR007",
+    "email": "user007@example.invalid",
+    "password": "$2b$10$jcOUtnj2EovduG82kLQUZ.SmFPfJRLWBGmbZ9bEi/AMtdHn3bRihu",
+    "role": "applicant",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "Id": "USR008",
+    "email": "user008@example.invalid",
+    "password": "$2b$10$jcOUtnj2EovduG82kLQUZ.SmFPfJRLWBGmbZ9bEi/AMtdHn3bRihu",
+    "role": "applicant",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "Id": "USR009",
+    "email": "user009@example.invalid",
+    "password": "$2b$10$jcOUtnj2EovduG82kLQUZ.SmFPfJRLWBGmbZ9bEi/AMtdHn3bRihu",
+    "role": "applicant",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "Id": "USR010",
+    "email": "user010@example.invalid",
+    "password": "$2b$10$jcOUtnj2EovduG82kLQUZ.SmFPfJRLWBGmbZ9bEi/AMtdHn3bRihu",
+    "role": "applicant",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  }
+]

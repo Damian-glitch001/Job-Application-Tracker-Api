@@ -1,0 +1,451 @@
+[
+  {
+    "Id": "NOT001",
+    "userId": "USR008",
+    "applicationId": "APP020",
+    "message": "Application submitted successfully",
+    "read": true,
+    "createdAt": "2026-12-02T22:40:07.122Z"
+  },
+  {
+    "Id": "NOT002",
+    "userId": "USR008",
+    "applicationId": "APP021",
+    "message": "Application submitted successfully",
+    "read": true,
+    "createdAt": "2026-12-03T13:21:37.458Z"
+  },
+  {
+    "Id": "NOT003",
+    "userId": "USR008",
+    "applicationId": "APP022",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-03T15:23:56.483Z"
+  },
+  {
+    "Id": "NOT004",
+    "userId": "USR008",
+    "applicationId": "APP023",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T21:55:55.791Z"
+  },
+  {
+    "Id": "NOT005",
+    "userId": "USR008",
+    "applicationId": "APP024",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T21:56:06.880Z"
+  },
+  {
+    "Id": "NOT006",
+    "userId": "USR008",
+    "applicationId": "APP025",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T21:57:51.380Z"
+  },
+  {
+    "Id": "NOT007",
+    "userId": "USR008",
+    "applicationId": "APP026",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T21:58:12.800Z"
+  },
+  {
+    "Id": "NOT008",
+    "userId": "USR008",
+    "applicationId": "APP027",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T21:59:09.566Z"
+  },
+  {
+    "Id": "NOT009",
+    "userId": "USR008",
+    "applicationId": "APP028",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:03:20.317Z"
+  },
+  {
+    "Id": "NOT010",
+    "userId": "USR008",
+    "applicationId": "APP029",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:04:21.929Z"
+  },
+  {
+    "Id": "NOT011",
+    "userId": "USR008",
+    "applicationId": "APP030",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:06:24.679Z"
+  },
+  {
+    "Id": "NOT012",
+    "userId": "USR008",
+    "applicationId": "APP031",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:06:32.853Z"
+  },
+  {
+    "Id": "NOT013",
+    "userId": "USR008",
+    "applicationId": "APP032",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:10:34.057Z"
+  },
+  {
+    "Id": "NOT014",
+    "userId": "USR008",
+    "applicationId": "APP033",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:11:07.022Z"
+  },
+  {
+    "Id": "NOT015",
+    "userId": "USR008",
+    "applicationId": "APP034",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:11:10.040Z"
+  },
+  {
+    "Id": "NOT016",
+    "userId": "USR008",
+    "applicationId": "APP035",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:11:24.503Z"
+  },
+  {
+    "Id": "NOT017",
+    "userId": "USR008",
+    "applicationId": "APP036",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:11:27.515Z"
+  },
+  {
+    "Id": "NOT018",
+    "userId": "USR008",
+    "applicationId": "APP037",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:12:01.678Z"
+  },
+  {
+    "Id": "NOT019",
+    "applicationId": "APP038",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:20:00.630Z"
+  },
+  {
+    "Id": "NOT020",
+    "applicationId": "APP039",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:20:53.627Z"
+  },
+  {
+    "Id": "NOT021",
+    "applicationId": "APP040",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:32:09.107Z"
+  },
+  {
+    "Id": "NOT022",
+    "applicationId": "APP041",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:32:19.430Z"
+  },
+  {
+    "Id": "NOT023",
+    "applicationId": "APP042",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:33:13.352Z"
+  },
+  {
+    "Id": "NOT024",
+    "applicationId": "APP043",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:33:51.676Z"
+  },
+  {
+    "Id": "NOT025",
+    "applicationId": "APP044",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:34:00.112Z"
+  },
+  {
+    "Id": "NOT026",
+    "applicationId": "APP045",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-04T22:34:21.947Z"
+  },
+  {
+    "Id": "NOT027",
+    "applicationId": "APP046",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-05T00:20:18.791Z"
+  },
+  {
+    "Id": "NOT028",
+    "applicationId": "APP047",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-05T00:23:42.950Z"
+  },
+  {
+    "Id": "NOT029",
+    "applicationId": "APP048",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-05T00:25:19.046Z"
+  },
+  {
+    "Id": "NOT030",
+    "applicationId": "APP049",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-05T00:34:30.348Z"
+  },
+  {
+    "Id": "NOT031",
+    "applicationId": "APP050",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-05T00:35:23.862Z"
+  },
+  {
+    "Id": "NOT032",
+    "applicationId": "APP051",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-05T22:45:43.527Z"
+  },
+  {
+    "Id": "NOT033",
+    "applicationId": "APP052",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-05T22:58:58.811Z"
+  },
+  {
+    "Id": "NOT034",
+    "userId": "USR004",
+    "applicationId": null,
+    "message": "Your role has been changed from recruiter to recruiter",
+    "read": false,
+    "createdAt": "2026-12-06T01:02:18.888Z"
+  },
+  {
+    "Id": "NOT035",
+    "userId": "USR003",
+    "applicationId": null,
+    "message": "Your role has been changed from recruiter to recruiter",
+    "read": true,
+    "createdAt": "2026-12-06T01:03:14.615Z"
+  },
+  {
+    "Id": "NOT036",
+    "userId": "USR003",
+    "applicationId": null,
+    "message": "Your role has been changed from recruiter to admin",
+    "read": false,
+    "createdAt": "2026-12-06T01:03:32.912Z"
+  },
+  {
+    "Id": "NOT037",
+    "userId": "USR003",
+    "applicationId": null,
+    "message": "Your role has been changed from admin to recruiter",
+    "read": false,
+    "createdAt": "2026-12-06T20:48:41.022Z"
+  },
+  {
+    "Id": "NOT038",
+    "userId": "USR004",
+    "applicationId": null,
+    "message": "Your role has been changed from recruiter to applicant",
+    "read": false,
+    "createdAt": "2026-12-06T20:55:11.072Z"
+  },
+  {
+    "Id": "NOT039",
+    "userId": "USR009",
+    "applicationId": "APP053",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-06T21:12:42.794Z"
+  },
+  {
+    "Id": "NOT040",
+    "userId": "USR009",
+    "applicationId": "APP053",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-06T23:23:45.283Z"
+  },
+  {
+    "Id": "NOT041",
+    "userId": "USR010",
+    "applicationId": "APP054",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-07T00:32:13.345Z"
+  },
+  {
+    "Id": "NOT042",
+    "userId": "USR010",
+    "applicationId": "APP055",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-07T00:35:44.208Z"
+  },
+  {
+    "Id": "NOT043",
+    "userId": "USR003",
+    "applicationId": "APP056",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-11T20:56:31.342Z"
+  },
+  {
+    "Id": "NOT044",
+    "userId": "USR003",
+    "applicationId": "APP057",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-11T20:57:49.797Z"
+  },
+  {
+    "Id": "NOT045",
+    "userId": "USR003",
+    "applicationId": "APP058",
+    "message": "Application submitted successfully",
+    "read": true,
+    "createdAt": "2026-12-11T21:17:42.556Z"
+  },
+  {
+    "Id": "NOT046",
+    "userId": "USR003",
+    "applicationId": null,
+    "message": "Your role has been changed from applicant to recruiter",
+    "read": false,
+    "createdAt": "2026-12-11T21:43:46.763Z"
+  },
+  {
+    "Id": "NOT047",
+    "userId": "USR010",
+    "applicationId": "APP059",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-11T22:44:58.899Z"
+  },
+  {
+    "Id": "NOT048",
+    "userId": "USR010",
+    "applicationId": "APP059",
+    "message": "Your application status has been updated to under review",
+    "read": false,
+    "createdAt": "2026-12-11T22:46:51.493Z"
+  },
+  {
+    "Id": "NOT049",
+    "userId": "USR009",
+    "applicationId": "APP060",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-11T22:59:17.214Z"
+  },
+  {
+    "Id": "NOT050",
+    "userId": "USR009",
+    "applicationId": "APP060",
+    "message": "Your application status has been updated to under review",
+    "read": false,
+    "createdAt": "2026-12-11T23:01:08.147Z"
+  },
+  {
+    "Id": "NOT051",
+    "userId": "USR009",
+    "applicationId": "APP060",
+    "message": "Your application status has been updated to interview",
+    "read": false,
+    "createdAt": "2026-12-11T23:08:13.001Z"
+  },
+  {
+    "Id": "NOT052",
+    "userId": "USR009",
+    "applicationId": "APP060",
+    "message": "Congratulations! You have received an offer for this position.",
+    "read": false,
+    "createdAt": "2026-12-11T23:13:40.510Z"
+  },
+  {
+    "Id": "NOT053",
+    "userId": "USR009",
+    "applicationId": "APP060",
+    "message": "You have accepted the offer",
+    "read": false,
+    "createdAt": "2026-12-11T23:17:17.295Z"
+  },
+  {
+    "Id": "NOT054",
+    "userId": "USR009",
+    "applicationId": "APP061",
+    "message": "Application submitted successfully",
+    "read": false,
+    "createdAt": "2026-12-11T23:21:06.662Z"
+  },
+  {
+    "Id": "NOT055",
+    "userId": "USR009",
+    "applicationId": "APP061",
+    "message": "Your application status has been updated to under review",
+    "read": false,
+    "createdAt": "2026-12-11T23:23:14.289Z"
+  },
+  {
+    "Id": "NOT056",
+    "userId": "USR009",
+    "applicationId": "APP061",
+    "message": "Congratulations! You have been selected for an interview for this position.",
+    "read": false,
+    "createdAt": "2026-12-11T23:23:49.515Z"
+  },
+  {
+    "Id": "NOT057",
+    "userId": "USR009",
+    "applicationId": "APP061",
+    "message": "Congratulations! You have received an offer for this position.",
+    "read": false,
+    "createdAt": "2026-12-11T23:24:11.037Z"
+  },
+  {
+    "Id": "NOT058",
+    "userId": "USR009",
+    "applicationId": "APP061",
+    "message": "You have accepted the offer",
+    "read": false,
+    "createdAt": "2026-12-11T23:25:38.125Z"
+  }
+]
